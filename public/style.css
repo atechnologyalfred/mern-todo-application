@@ -1,0 +1,24 @@
+* {
+    padding: 0;
+    margin: 0;
+    box-sizing: border-box;
+    font-family: monospace;
+}
+body {
+    background-color: #f4f6f8;
+}
+.primary-heading, .secondary-heading {
+    text-align: center;
+    margin-top: 2rem;
+    text-transform: uppercase;
+    font-weight: bold;
+}
+
+.todo {
+
+    width: 70%;
+    margin: 3rem auto;
+}
+img {
+    width: 100%;
+}
